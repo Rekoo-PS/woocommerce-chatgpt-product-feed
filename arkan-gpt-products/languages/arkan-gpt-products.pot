@@ -1,0 +1,217 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Arkan GPT Products 1.1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"MIME-Version: 1.0\n"
+"X-Domain: arkan-gpt-products\n"
+
+msgid "%1$d exported · %2$d blocked · Built %3$s"
+msgstr ""
+
+msgid "%d exported"
+msgstr ""
+
+msgid "Access denied."
+msgstr ""
+
+msgid "All categories"
+msgstr ""
+
+msgid "All items"
+msgstr ""
+
+msgid "Approve selected"
+msgstr ""
+
+msgid "Approved"
+msgstr ""
+
+msgid "Brand"
+msgstr ""
+
+msgid "Build failed. Check the PHP error log and rebuild."
+msgstr ""
+
+msgid "Build history and blocked items"
+msgstr ""
+
+msgid "Category"
+msgstr ""
+
+msgid "Changes saved. Check the feed status below."
+msgstr ""
+
+msgid "Choose a specific value for each variation attribute."
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Confirm market and currency support in Business Hub before publishing. Use a brand that matches the product page."
+msgstr ""
+
+msgid "Copied"
+msgstr ""
+
+msgid "Copy URL"
+msgstr ""
+
+msgid "Default brand"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "Direct image URL"
+msgstr ""
+
+msgid "Download .gz"
+msgstr ""
+
+msgid "Enter a brand, seller and two-letter country codes."
+msgstr ""
+
+msgid "Exclude out-of-stock items"
+msgstr ""
+
+msgid "Exclude selected"
+msgstr ""
+
+msgid "Excluded"
+msgstr ""
+
+msgid "Failed"
+msgstr ""
+
+msgid "Feed URL"
+msgstr ""
+
+msgid "Feed preview for #%d"
+msgstr ""
+
+msgid "Feed settings"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
+msgid "GPT Products"
+msgstr ""
+
+msgid "Hidden, unpublished or password protected."
+msgstr ""
+
+msgid "Invalid product link."
+msgstr ""
+
+msgid "Missing or invalid image URL."
+msgstr ""
+
+msgid "Missing regular price."
+msgstr ""
+
+msgid "Missing title."
+msgstr ""
+
+msgid "Missing variation attributes."
+msgstr ""
+
+msgid "Name, SKU or ID"
+msgstr ""
+
+msgid "New products and variations wait for approval. Excluding an item only removes it from this feed. Approved items follow store updates."
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "No current file. Rebuild to refresh the preview."
+msgstr ""
+
+msgid "No items match these filters."
+msgstr ""
+
+msgid "Out of stock."
+msgstr ""
+
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+msgid "Pending"
+msgstr ""
+
+msgid "Preview & edit"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Price / Stock"
+msgstr ""
+
+msgid "Product"
+msgstr ""
+
+msgid "Product review"
+msgstr ""
+
+msgid "Product unavailable."
+msgstr ""
+
+msgid "Public feed enabled"
+msgstr ""
+
+msgid "Public feed off"
+msgstr ""
+
+msgid "Publish the approved feed at the public URL"
+msgstr ""
+
+msgid "Rebuild file"
+msgstr ""
+
+msgid "Return to pending"
+msgstr ""
+
+msgid "Review"
+msgstr ""
+
+msgid "Reviews changed in another window. Reload the catalog and try again."
+msgstr ""
+
+msgid "Save feed details"
+msgstr ""
+
+msgid "Save settings"
+msgstr ""
+
+msgid "Search products"
+msgstr ""
+
+msgid "Select items and a review action."
+msgstr ""
+
+msgid "Select this page"
+msgstr ""
+
+msgid "Seller"
+msgstr ""
+
+msgid "Store country"
+msgstr ""
+
+msgid "Target countries (comma-separated codes)"
+msgstr ""
+
+msgid "These edits affect this feed only. Clear a field to use the store value. Saving does not approve the item."
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Unsupported product type or missing parent."
+msgstr ""
