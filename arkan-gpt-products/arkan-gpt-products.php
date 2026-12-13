@@ -1,10 +1,11 @@
 <?php
 /**
- * Plugin Name: Arkan GPT Products
+ * Plugin Name: ChatGPT Product Feed for WooCommerce
  * Description: Review WooCommerce products and publish a manually approved ChatGPT catalog.
- * Version: 1.1.0
- * Plugin URI: https://github.com/Rekoo-PS/arkan-gpt-products
- * Author: Rekoo-PS
+ * Version: 1.1.1
+ * Plugin URI: https://github.com/Rekoo-PS/woocommerce-chatgpt-product-feed
+ * Author: Arkan Studio
+ * Author URI: https://arkan-studio.com/
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
  * Requires at least: 6.5
@@ -127,7 +128,7 @@ function rebuild() {
         update_option('agpt_snapshot',['revision'=>$rev,'data'=>$payload]+$entry,false);
     } catch (\Throwable $e) {
         $entry=['time'=>time(),'count'=>0,'issues'=>[],'error'=>true];
-        error_log('Arkan GPT Products: '.$e->getMessage());
+        error_log('ChatGPT Product Feed for WooCommerce: '.$e->getMessage());
     }
     array_unshift($history,$entry);
     update_option('agpt_history',array_slice($history,0,10),false);

@@ -3,10 +3,10 @@ namespace Arkan\GPT;
 defined('ABSPATH') || exit;
 
 add_action('admin_menu',function(){
-    $page=add_submenu_page('woocommerce','Arkan GPT Products',__('GPT Products','arkan-gpt-products'),'manage_woocommerce',SLUG,__NAMESPACE__.'\screen');
+    $page=add_submenu_page('woocommerce','ChatGPT Product Feed for WooCommerce',__('ChatGPT Feed','arkan-gpt-products'),'manage_woocommerce',SLUG,__NAMESPACE__.'\screen');
     add_action('load-'.$page,function(){
-        wp_enqueue_style(SLUG,plugins_url('catalog.css',__FILE__),[],'1.1.0');
-        wp_enqueue_script(SLUG,plugins_url('catalog.js',__FILE__),[], '1.1.0',true);
+        wp_enqueue_style(SLUG,plugins_url('catalog.css',__FILE__),[],'1.1.1');
+        wp_enqueue_script(SLUG,plugins_url('catalog.js',__FILE__),[], '1.1.1',true);
     });
 },90);
 function page_url($args=[]) { return add_query_arg(['page'=>SLUG]+$args,admin_url('admin.php')); }
@@ -105,7 +105,7 @@ function screen() {
     $date=static fn($ts)=>wp_date('Y-m-d H:i:s',$ts);
     ?>
     <div class="wrap agpt">
-    <h1>Arkan GPT Products <small>v1.1.0</small></h1>
+    <h1>ChatGPT Product Feed for WooCommerce <small>v1.1.1</small></h1>
     <?php if (isset($_GET['saved'])): ?><div class="notice notice-success"><p><?=esc_html__('Changes saved. Check the feed status below.', 'arkan-gpt-products')?></p></div><?php endif; ?>
     <section class="agpt-top">
       <div><strong><?=esc_html($cfg['enabled'] ? __('Public feed enabled','arkan-gpt-products') : __('Public feed off','arkan-gpt-products'))?></strong>

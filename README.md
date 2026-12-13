@@ -1,16 +1,20 @@
-# Arkan GPT Products
+# ChatGPT Product Feed for WooCommerce
+
+Developed by [Arkan Studio](https://arkan-studio.com/).
 
 Choose which WooCommerce products appear in a hosted ChatGPT product feed. Each simple product and each variation starts pending. Approving a size or color leaves the other variations pending.
 
-**[Download the WordPress plugin ZIP](https://github.com/Rekoo-PS/arkan-gpt-products/releases/latest/download/arkan-gpt-products.zip)** · [Releases](https://github.com/Rekoo-PS/arkan-gpt-products/releases) · [Report an issue](https://github.com/Rekoo-PS/arkan-gpt-products/issues)
+**[Download the WordPress plugin ZIP](https://github.com/Rekoo-PS/woocommerce-chatgpt-product-feed/releases/latest/download/arkan-gpt-products.zip)** · [Releases](https://github.com/Rekoo-PS/woocommerce-chatgpt-product-feed/releases) · [Report an issue](https://github.com/Rekoo-PS/woocommerce-chatgpt-product-feed/issues)
 
 This independent community plugin runs on your WordPress site. It requires WooCommerce, PHP 8.2 or newer with zlib, WordPress 6.5 or newer, and HTTPS. No OpenAI API key is needed. The plugin does not place orders or send the catalog to OpenAI. You configure the hosted file in your own Business Hub account.
 
 ## Install and review
 
+Upgrading from Arkan GPT Products? The ZIP filename and plugin folder stay the same so WordPress can replace the existing installation without losing settings or approvals.
+
 1. Download **arkan-gpt-products.zip** from Releases. The GitHub source archive includes development files. Use the plugin ZIP for WordPress.
 2. In WordPress, open **Plugins → Add New → Upload Plugin**, install the ZIP and activate it.
-3. Open **WooCommerce → GPT Products → Feed settings**. Confirm the seller, brand, store country and target countries. A fresh installation uses the site name and WooCommerce base country as starting values. Leave the public feed off for now.
+3. Open **WooCommerce → ChatGPT Feed → Feed settings**. Confirm the seller, brand, store country and target countries. A fresh installation uses the site name and WooCommerce base country as starting values. Leave the public feed off for now.
 4. Filter by category or search by name, SKU or ID. Open **Preview & edit** to adjust feed-only fields. If all descriptions are empty, the exported title doubles as the description.
 5. Select the items you want and click **Approve selected**. Review **Build history and blocked items**, then download and inspect the gzip file. Check each price against the public store, especially for tax, wholesale or quantity-based pricing.
 6. Enable **Publish the approved feed at the public URL** and save. Copy the URL and test it while signed out. Anyone with the URL can download the approved data, so use public images and descriptions only.

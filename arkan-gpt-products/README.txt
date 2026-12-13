@@ -1,7 +1,7 @@
-Arkan GPT Products 1.1.0
+ChatGPT Product Feed for WooCommerce 1.1.1
 Requires PHP 8.2+, zlib and active WooCommerce.
 
-Install the ZIP in Plugins > Add New > Upload Plugin, activate it and open WooCommerce > GPT Products. Managers with manage_woocommerce can review the catalog. No setup in UltimatePOS is needed.
+Install the ZIP in Plugins > Add New > Upload Plugin, activate it and open WooCommerce > ChatGPT Feed. Managers with manage_woocommerce can review the catalog.
 
 Review
 New simple products and individual variations start pending. Search by SKU, ID or title, filter by category, then select individual rows or the current page. Approve selected adds them to the approved list. Exclude selected or Return to pending withdraws approval without changing the store. Approval is attached to a WooCommerce ID. Review repurposed products and items that stop syncing separately. All store products of supported types are candidates, including those created outside UltimatePOS.

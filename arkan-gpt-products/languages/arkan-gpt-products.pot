@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Arkan GPT Products 1.1.0\n"
+"Project-Id-Version: ChatGPT Product Feed for WooCommerce 1.1.1\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "MIME-Version: 1.0\n"
@@ -40,6 +40,9 @@ msgid "Category"
 msgstr ""
 
 msgid "Changes saved. Check the feed status below."
+msgstr ""
+
+msgid "ChatGPT Feed"
 msgstr ""
 
 msgid "Choose a specific value for each variation attribute."
@@ -97,9 +100,6 @@ msgid "Feed settings"
 msgstr ""
 
 msgid "Filter"
-msgstr ""
-
-msgid "GPT Products"
 msgstr ""
 
 msgid "Hidden, unpublished or password protected."
